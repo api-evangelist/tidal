@@ -135,10 +135,10 @@ Everything profiled for TIDAL is published on APIs.io rather than in this reposi
 - [TIDAL Video Manifests API](https://apis.io/apis/tidal/tidal-videomanifests-api/) — The videoManifests API from TIDAL — 1 operation(s) for videomanifests.
 - [TIDAL Videos API](https://apis.io/apis/tidal/tidal-videos-api/) — The videos API from TIDAL — 11 operation(s) for videos.
 - [TIDAL User Reports API](https://apis.io/apis/tidal/tidal-user-reports-api/) — The User Reports API from TIDAL — 1 operation(s) for user reports.
-- [TIDAL Dynamic Modules API](https://apis.io/apis/tidal/tidal-dynamic-modules-api/) — The Dynamic Modules API from TIDAL — 2 operation(s) for dynamic modules.
-- [TIDAL Search Results API](https://apis.io/apis/tidal/tidal-search-results-api/) — The Search Results API from TIDAL — 7 operation(s) for search results.
-- [TIDAL Search Suggestions API](https://apis.io/apis/tidal/tidal-search-suggestions-api/) — The Search Suggestions API from TIDAL — 3 operation(s) for search suggestions.
-- [TIDAL User Recommendations API](https://apis.io/apis/tidal/tidal-user-recommendations-api/) — The User Recommendations API from TIDAL — 5 operation(s) for user recommendations.
+- [TIDAL Dynamic Modules API](https://apis.io/apis/tidal/tidal-dynamic-modules-api/) — The Dynamic Modules API from TIDAL, for dynamic modules.
+- [TIDAL Search Results API](https://apis.io/apis/tidal/tidal-search-results-api/) — The Search Results API from TIDAL, for search results.
+- [TIDAL Search Suggestions API](https://apis.io/apis/tidal/tidal-search-suggestions-api/) — The Search Suggestions API from TIDAL, for search suggestions.
+- [TIDAL User Recommendations API](https://apis.io/apis/tidal/tidal-user-recommendations-api/) — The User Recommendations API from TIDAL, for user recommendations.
 
 ### Published properties
 
@@ -158,17 +158,11 @@ Multi-step workflows that chain operations into a business task.
 - [TIDAL Track Playback Manifest](https://apis.io/arazzos/tidal/tidal-track-playback-manifest-workflow/)
 - [TIDAL Video Explorer](https://apis.io/arazzos/tidal/tidal-video-explorer-workflow/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/tidal/](https://apis.io/graphqls/tidal/tidal-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Tidal Agentic Access](https://apis.io/agentic-access/tidal/tidal-agentic-access/)
+- [TIDAL Agentic Access](https://apis.io/agentic-access/tidal/tidal-agentic-access/)
 
 #### JSON Schema (5)
 
@@ -196,10 +190,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Tidal Create Playlist Example](https://apis.io/examples/tidal/tidal-create-playlist-example/)
-- [Tidal Get Album Example](https://apis.io/examples/tidal/tidal-get-album-example/)
-- [Tidal Search Example](https://apis.io/examples/tidal/tidal-search-example/)
-- [Tidal Track Manifest Example](https://apis.io/examples/tidal/tidal-track-manifest-example/)
+- [TIDAL Create Playlist Example](https://apis.io/examples/tidal/tidal-create-playlist-example/)
+- [TIDAL Get Album Example](https://apis.io/examples/tidal/tidal-get-album-example/)
+- [TIDAL Search Example](https://apis.io/examples/tidal/tidal-search-example/)
+- [TIDAL Track Manifest Example](https://apis.io/examples/tidal/tidal-track-manifest-example/)
 
 #### Collections (83)
 
@@ -243,33 +237,33 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tidal Authentication](https://apis.io/security/tidal/tidal-authentication/)
-- [Tidal Domain Security](https://apis.io/security/tidal/tidal-domain-security/)
-- [Tidal Vulnerability Disclosure](https://apis.io/security/tidal/tidal-vulnerability-disclosure/)
+- [TIDAL Authentication](https://apis.io/security/tidal/tidal-authentication/)
+- [TIDAL Domain Security](https://apis.io/security/tidal/tidal-domain-security/)
+- [TIDAL Vulnerability Disclosure](https://apis.io/security/tidal/tidal-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Tidal Scopes](https://apis.io/scopes/tidal/tidal-scopes/)
+- [TIDAL Scopes](https://apis.io/scopes/tidal/tidal-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tidal Plans Pricing](https://apis.io/plans/tidal/tidal-plans-pricing/)
+- [TIDAL Plans Pricing](https://apis.io/plans/tidal/tidal-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tidal Rate Limits](https://apis.io/rate-limits/tidal/tidal-rate-limits/)
+- [TIDAL Rate Limits](https://apis.io/rate-limits/tidal/tidal-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Tidal Finops](https://apis.io/finops/tidal/tidal-finops/)
+- [TIDAL Finops](https://apis.io/finops/tidal/tidal-finops/)
 
 ## Where to find this API
 
@@ -286,18 +280,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 63.1 |
+| Contract quality | 68.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 44.0 |
-| Access clarity | 50.0 |
+| Access clarity | 40.4 |
 
-**Agent readiness 31.9** — agent-ready
+**Agent readiness 39.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -307,7 +301,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -315,13 +309,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | documented (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
