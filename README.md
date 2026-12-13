@@ -164,15 +164,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [TIDAL Agentic Access](https://apis.io/agentic-access/tidal/tidal-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
 - [TIDAL Album](https://apis.io/schemas/tidal/tidal-album/)
 - [TIDAL Artist](https://apis.io/schemas/tidal/tidal-artist/)
+- [DynamicModules_Multi_Relationship_Data_Document](https://apis.io/schemas/tidal/tidal-dynamic-modules-multi-relationship-data-document/)
+- [DynamicModules_Multi_Resource_Data_Document](https://apis.io/schemas/tidal/tidal-dynamic-modules-multi-resource-data-document/)
 - [TIDAL Playlist](https://apis.io/schemas/tidal/tidal-playlist/)
+- [SearchResults_Multi_Relationship_Data_Document](https://apis.io/schemas/tidal/tidal-search-results-multi-relationship-data-document/)
+- [SearchResults_Single_Resource_Data_Document](https://apis.io/schemas/tidal/tidal-search-results-single-resource-data-document/)
+- [SearchSuggestions_Multi_Relationship_Data_Document](https://apis.io/schemas/tidal/tidal-search-suggestions-multi-relationship-data-document/)
+- [SearchSuggestions_Single_Resource_Data_Document](https://apis.io/schemas/tidal/tidal-search-suggestions-single-resource-data-document/)
 - [TIDAL Track](https://apis.io/schemas/tidal/tidal-track/)
 - [TIDAL User](https://apis.io/schemas/tidal/tidal-user/)
+- [UserRecommendations_Multi_Relationship_Data_Document](https://apis.io/schemas/tidal/tidal-user-recommendations-multi-relationship-data-document/)
+- [UserRecommendations_Single_Resource_Data_Document](https://apis.io/schemas/tidal/tidal-user-recommendations-single-resource-data-document/)
 
 #### JSON-LD (1)
 
